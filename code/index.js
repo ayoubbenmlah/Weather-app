@@ -22,17 +22,21 @@ weatherForm.addEventListener("submit",async event=>{
 async function getweatherdata(city,apiKey){
     const api_url=`https://api.openweathermap.org/data/2.5/weather?q= ${city} &appid=${apiKey}`;
     const response=await fetch(api_url);
-    console.log(response)
+    console.log(response);
     if(!response.ok){
         throw new Error("Could not fetch weather data");
     }
+    
     return await response.json();//who is json
 }
 
+
 function displayweatherinfo(data){
+    
     const {name:city
            ,main:{temp,humidity,}
            ,weather:[{description,id}]}=data;
+           
     card.textContent="";
     card.style.display="flex";
     
