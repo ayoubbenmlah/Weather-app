@@ -1,7 +1,11 @@
 const weatherForm=document.querySelector(".weatherForm");
 const cityInput=document.querySelector(".cityInput");
 const card=document.querySelector(".card");
+
+//api i key from AccuWeather.
 const apiKey="35714c4930fce36376d3b20830b484b0";
+//too lazy to write in depth comments figure it out on your own :)
+//main function linked to an event listener that waits for any submit button to be clicked and executes the code inside of it
 
 weatherForm.addEventListener("submit",async event=>{
   event.preventDefault();
@@ -19,6 +23,7 @@ weatherForm.addEventListener("submit",async event=>{
   }
 });
 
+//allows us to get api data , we also use async to avoid blocking the whole app while waiting for the data should a late respone accure.
 async function getweatherdata(city,apiKey){
     const api_url=`https://api.openweathermap.org/data/2.5/weather?q= ${city} &appid=${apiKey}`;
     const response=await fetch(api_url);
@@ -30,6 +35,7 @@ async function getweatherdata(city,apiKey){
     return await response.json();//who is json
 }
 
+//Dom manipulation that injects data into our webiste.
 
 function displayweatherinfo(data){
     
@@ -67,7 +73,7 @@ function displayweatherinfo(data){
     card.appendChild(descDisplay);
     card.appendChild(weatherEmoji);
 }      
-
+//switch cases for weather codes provieded .
 function getweatheremoji(weatherId){
     
     switch(true){
