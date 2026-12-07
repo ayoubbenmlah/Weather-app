@@ -1,3 +1,8 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  margin-top: 5px;
+}
 body{
 background-image: url("image1\ -\ Copy.webp");
 background-size:cover;
@@ -34,9 +39,7 @@ min-height: 100vh;
   border-radius: 15px;
   border-left: 6px solid #fbbf24;
   display:block;
-text-align: center;
-
-
+  text-align: center;
 }
 #cc{
   font-family: 'Poppins', sans-serif;
@@ -55,23 +58,23 @@ box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.507);
 ul{
    list-style-type: none;
 }
-#name{
 
-}
-footer{
- 
-    display:inline-block;
-    margin-left:45%;
-   
-    font-size: 19px;
-    font-weight: bold;
-   
+#Home_button{
+    margin-top:50px ;
+    display:flex ;
+    margin-right: auto;
+    margin-left: auto;
     background-color: #bdccd6;
     padding:8px 18px ;
-    border-radius:20px;
+    border-radius:15px;
     border:1px solid #bae6fd;
-   
 
+}
+
+#Home_button>a{
+    text-align: center;
+    font-size: 19px;
+    font-weight: bold;
 }
 footer a{
  text-decoration: none;

@@ -1,6 +1,7 @@
 body{
     font-family: Arial,sans-serif;
-    background-color: hsl(0, 0%, 95%);
+    background-color: rgba(128, 128, 128, 0.204);
+    
     margin:0;
     display: flex;
     flex-direction: column;
@@ -43,7 +44,7 @@ button[type="submit"]:hover{
 }
 
 .card{
-    background: linear-gradient(180deg,hsl(210,100%,75%),hsl(40,100%,75%));
+    background: linear-gradient(180deg,hsla(122, 39%, 50%),hsl(255, 255%, 255%));
     padding: 50px;
     box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.507);
     min-width: 300px;
@@ -92,17 +93,22 @@ p{
     font-weight: bold;
     color: rgba(0, 0, 0, 0.747);
 }
-.bloq1{
-    display:flex;
-}
+
 #log{
   position:relative ;top: 15px ;
   font-size: 50px;
   font-family:'Courier New', Courier, monospace ;
   color: rgb(13, 152, 13);
 }
+
+.bloq1{
+
+}
+
 #about{
     display:block;
+    text-align: center;
+    width: 94%;
     align-self: flex-end;   
     margin: 10px 30px 10px 0px;
     text-decoration: none;
