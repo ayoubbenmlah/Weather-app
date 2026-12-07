@@ -76,6 +76,7 @@ function displayweatherinfo(data){
     card.appendChild(descDisplay);
     card.appendChild(weatherEmoji);
 }      
+
 //switch cases for weather codes provieded .
 function getweatheremoji(weatherId){
     
