@@ -27,12 +27,15 @@ weatherForm.addEventListener("submit",async event=>{
 async function getweatherdata(city,apiKey){
     const api_url=`https://api.openweathermap.org/data/2.5/weather?q= ${city} &appid=${apiKey}`;
     const response=await fetch(api_url);
+    
     console.log(response);
     if(!response.ok){
         throw new Error("Could not fetch weather data");
     }
     
-    return await response.json();//who is json
+    const data=await response.json();//who is json
+    console.log(data);
+    return data;
 }
 
 //Dom manipulation that injects data into our webiste.
